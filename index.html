@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Liberated/AI Leads</title>
+<meta name="description" content="Liberated/AI Leads: your AI-powered lead generator. Contact sales to get started.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&family=Poppins:wght@600;700&family=Open+Sans:wght@400;600;700&display=swap">
+<style>
+  :root { --navy:#003E65; --navy-dark:#002b47; --blue:#288FC0; --gold:#E7B831; --tint:#D6E8F3; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; min-height: 100%; }
+  body {
+    background: var(--navy); color: #fff; font-family: 'Open Sans', sans-serif;
+    min-height: 100vh; display: flex; flex-direction: column; position: relative; overflow-x: hidden;
+  }
+  .circle { position: absolute; border-radius: 50%; pointer-events: none; }
+  .c1 { width: 720px; height: 720px; background: rgba(40,143,192,.2); top: -280px; right: -260px; }
+  .c2 { width: 420px; height: 420px; background: rgba(40,143,192,.14); bottom: -200px; left: -160px; }
+  .c3 { width: 84px; height: 84px; background: var(--gold); top: 56px; right: 72px; }
+  header, main, footer { position: relative; width: 100%; max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+  header { padding-top: 32px; display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+  .wordmark { font-family: 'DM Sans', sans-serif; font-weight: 700; font-size: 26px; color: #fff; text-decoration: none; }
+  .stamp {
+    display: inline-block; transform: rotate(-4deg); border: 2px solid var(--gold); color: var(--gold);
+    border-radius: 6px; padding: 5px 9px 4px; font-family: 'DM Sans', sans-serif; font-weight: 700;
+    font-size: 14px; letter-spacing: .2em; line-height: 1;
+  }
+  main { flex: 1; display: flex; flex-wrap: wrap; align-items: center; gap: 48px; padding-top: 56px; padding-bottom: 56px; }
+  .copy { flex: 1 1 420px; display: flex; flex-direction: column; gap: 22px; align-items: flex-start; }
+  .badge {
+    background: var(--gold); color: var(--navy); border-radius: 999px; padding: 6px 14px;
+    font-size: 12px; font-weight: 700; letter-spacing: .14em;
+  }
+  h1 { margin: 0; font-family: 'DM Sans', sans-serif; font-weight: 700; font-size: clamp(38px, 6vw, 60px); line-height: 1.05; letter-spacing: -.5px; }
+  h1 span { color: var(--gold); }
+  p.lead { margin: 0; font-size: 19px; line-height: 1.55; color: var(--tint); max-width: 560px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 6px; }
+  .btn {
+    display: inline-flex; align-items: center; border-radius: 999px; padding: 15px 28px;
+    font-family: 'Poppins', sans-serif; font-weight: 700; font-size: 17px; text-decoration: none;
+  }
+  .btn-gold { background: var(--gold); color: var(--navy); }
+  .btn-gold:hover, .btn-gold:focus-visible { background: #fff; }
+  .btn-line { border: 2px solid #fff; color: #fff; }
+  .btn-line:hover, .btn-line:focus-visible { background: rgba(255,255,255,.1); }
+  .btn:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+  ul.features { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 10px; }
+  ul.features li { display: flex; gap: 12px; align-items: center; font-size: 16px; }
+  ul.features li::before {
+    content: ""; width: 12px; height: 12px; border-radius: 50%; background: var(--gold); flex: none;
+  }
+  .card {
+    flex: 0 1 340px; background: rgba(255,255,255,.1); border: 2px solid rgba(231,184,49,.75);
+    border-radius: 22px; padding: 20px; display: flex; flex-direction: column; gap: 14px;
+  }
+  .card img { width: 100%; height: 300px; object-fit: cover; object-position: top; border-radius: 14px; display: block; }
+  .quote { font-family: 'Poppins', sans-serif; font-weight: 700; font-size: 20px; line-height: 1.3; margin: 0; }
+  .quote span { color: var(--gold); }
+  .who { display: flex; flex-direction: column; font-size: 15px; }
+  .who b { font-size: 16px; }
+  .who span { color: var(--gold); font-weight: 600; }
+  footer { padding-bottom: 28px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 13px; color: var(--tint); }
+  footer a { color: #fff; }
+  @media (max-width: 600px) {
+    .c3 { width: 56px; height: 56px; top: 28px; right: 20px; }
+    main { padding-top: 32px; gap: 36px; }
+    .card img { height: 240px; }
+  }
+</style>
+</head>
+<body>
+  <div class="circle c1" aria-hidden="true"></div>
+  <div class="circle c2" aria-hidden="true"></div>
+  <div class="circle c3" aria-hidden="true"></div>
+
+  <header>
+    <a class="wordmark" href="https://liberatedai.ca">Liberated/AI</a>
+    <span class="stamp">LEADS</span>
+  </header>
+
+  <main>
+    <section class="copy">
+      <span class="badge">AI LEAD GENERATOR TOOL</span>
+      <h1>Your <span>AI-powered</span> lead generator.</h1>
+      <p class="lead">We are onboarding new customers personally. Talk to our team to get your account set up and your first ranked leads ready.</p>
+      <ul class="features">
+        <li>AI ranks every lead by how well they fit your business</li>
+        <li>Verified work emails, revealed in batches</li>
+        <li>Personalized outreach you approve before it sends</li>
+      </ul>
+      <div class="actions">
+        <a class="btn btn-gold" href="mailto:info@liberatedai.ca?subject=Liberated%2FAI%20Leads%3A%20Contact%20sales&amp;body=Hi%20LiberatedAI%2C%0A%0AI%27m%20interested%20in%20Liberated%2FAI%20Leads.%20Please%20get%20in%20touch.%0A%0AName%3A%0ACompany%3A%0APhone%3A">Contact sales</a>
+        <a class="btn btn-line" href="https://liberatedai.ca">Visit liberatedai.ca</a>
+      </div>
+    </section>
+
+    <figure class="card">
+      <img src="ruth-orekogbe-headshot.jpg" alt="Ruth Orekogbe, CEO of LiberatedAI">
+      <p class="quote"><span>&ldquo;</span>Lead generation has never been easier.<span>&rdquo;</span></p>
+      <figcaption class="who"><b>Ruth Orekogbe</b><span>CEO, LiberatedAI</span></figcaption>
+    </figure>
+  </main>
+
+  <footer>
+    <span>&copy; 2026 LiberatedAI Inc. Edmonton, Alberta.</span>
+    <a href="mailto:info@liberatedai.ca">info@liberatedai.ca</a>
+  </footer>
+</body>
+</html>
